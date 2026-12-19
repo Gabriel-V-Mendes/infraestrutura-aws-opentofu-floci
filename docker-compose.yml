@@ -7,7 +7,7 @@ name: floci-aws-emulator
 
 services:
   floci:
-    image: floci/floci:2.3.0@sha256:e0b292df4dc9559b7b1bf4f51bdda4bb8e269276236438cd03cae661260ea8a9
+    image: floci/floci:2.7.0@sha256:a1e100040c3930a17ac3cf475a26688bd9c11b87ddfed37a3064259312338687
     ports:
       - "127.0.0.1:${FLOCI_PORT:-4566}:4566"
     environment:
